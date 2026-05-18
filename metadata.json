@@ -1,0 +1,6 @@
+{
+  "name": "OmniCommerce Enterprise",
+  "description": "An AI-powered enterprise e-commerce platform featuring Copilot insights, real-time tracking, bulk product uploads, and automated customer support integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
